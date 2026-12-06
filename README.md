@@ -21,6 +21,7 @@
 </p>
 
 ## Informasi Proyek
+### Tim Pengembang 
 
 | Keterangan | Detail |
 |---|---|
